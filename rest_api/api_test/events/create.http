@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXIyQGV4YW1wbGUuY29tIiwiZXhwIjoxNzczMjM0OTk4LCJ1c2VySWQiOjJ9.vFImSE0Emt-8hIXtlh4ukEU7ewd4sMvCduC4SJLzxuU
+
+{
+  "name": "Third Event",
+  "description": "This is a sample event.",
+  "location": "Warszawa",
+  "date_time": "2026-07-01T10:00:00Z"
+}

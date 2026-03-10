@@ -1,0 +1,10 @@
+PUT http://localhost:8080/events/3
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXIyQGV4YW1wbGUuY29tIiwiZXhwIjoxNzczMjM1MTA4LCJ1c2VySWQiOjJ9.NxmCfuJgCueuWdP2M_mqlKSQFsl7GAI7Vt0MBqzShXM
+
+{
+  "name": "Updated Event",
+  "description": "This is an updated event.",
+  "location": "Warsaw",
+  "date_time": "2026-08-01T10:00:00Z"
+}
